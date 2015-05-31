@@ -1,0 +1,1 @@
+Most new feature can be implemented by adding a new View.
