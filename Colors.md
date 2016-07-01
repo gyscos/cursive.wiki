@@ -43,7 +43,9 @@ These colors are then used in pairs (foreground and background) to define some c
     * Its *background* color is `highlight_inactive`.
     * Its *foreground* color is `view`.
 
-Users then simply select the color style they want to use for each part of the application, and the corresponding colors from the theme are applied.
+On top of a color style, some effects can be applied, like `Reverse`, which swaps the foreground and background colors.
+
+Users then simply select the color style and effects they want to use for each part of the application, and the corresponding colors from the theme are applied.
 
 # Initialization sequence
 
