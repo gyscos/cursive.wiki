@@ -2,7 +2,7 @@ To actually interface with the terminal, Cursive uses a backend library. While t
 
 ## Available backends
 
-* `ncurses` _(default)_: uses the [ncurses-rs] library directly
+* `ncurses` _(default)_: uses the [ncurses-rs] library directly. Currently only compatible on Linux and MacOS.
 * `pancurses`: uses the [pancurses] library, which forwards calls to [ncurses-rs] on Linux/MacOS or [pdcurses-sys] on Windows.
 * `bear-lib-terminal`: uses the cross-platform [BearLibTerminal.rs] binding.
 
