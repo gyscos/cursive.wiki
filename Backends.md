@@ -2,13 +2,13 @@ To actually interface with the terminal, Cursive uses a backend library. While t
 
 ## Available backends
 
-* `ncurses` _(default)_: uses the [ncurses-rs] library directly. Currently only compatible on Linux and MacOS.
-* `pancurses`: uses the [pancurses] library, which forwards calls to [ncurses-rs] on Linux/MacOS or [pdcurses-sys] on Windows.
-* `bear-lib-terminal`: uses the cross-platform [BearLibTerminal.rs] binding.
+* `ncurses` _(default)_: uses the [ncurses-rs] library directly. Currently only compatible on Linux and macOS.
+* `pancurses`: uses the [pancurses] library, which forwards calls to [ncurses-rs] on Linux/macOS or [pdcurses-sys] on Windows.
+* `bear-lib-terminal`: uses the cross-platform [BearLibTerminal.rs] binding. Works on Linux and Windows.
 
     Note: BearLibTerminal is a graphical application emulating a terminal. There is an [archlinux package](https://aur.archlinux.org/packages/bearlibterminal-hg/), or you can [download a release](https://github.com/nabijaczleweli/BearLibTerminal.rs/releases).
 
-* `termion`: uses the pure-rust [termion] library. Still in heavy development.
+* `termion`: uses the pure-rust [termion] library. Still in heavy development. Works on Linux and macOS.
 
 [ncurses-rs]: https://github.com/jeaye/ncurses-rs
 [pancurses]: https://github.com/ihalila/pancurses
