@@ -8,7 +8,7 @@ To actually interface with the terminal, Cursive uses a backend library. While t
 
     Note: BearLibTerminal is a graphical application emulating a terminal. There is an [archlinux package](https://aur.archlinux.org/packages/bearlibterminal-hg/), or you can [download a release](https://github.com/nabijaczleweli/BearLibTerminal.rs/releases).
 
-* `termion`: uses the pure-rust [termion] library. Still in heavy development. Works on Linux and macOS.
+* `termion`: uses the pure-rust [termion] library. Still in heavy development. Works on Linux, macOS, and Redox.
 
 [ncurses-rs]: https://github.com/jeaye/ncurses-rs
 [pancurses]: https://github.com/ihalila/pancurses
