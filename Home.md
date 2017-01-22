@@ -2,5 +2,6 @@ Welcome to the Cursive wiki. This is mostly for people working on the Cursive li
 
 ## Basics
 
+* [[Colors]]
 * [[Design philosophy]]
-* [[Adding a new view]]
+* [[Adding a new view type]]
