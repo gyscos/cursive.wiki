@@ -1,0 +1,1 @@
+Most new feature can be implemented by implementing the `View` trait on your own type.
