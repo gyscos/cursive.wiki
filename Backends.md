@@ -22,7 +22,7 @@ To use a different backend, you will have to disable the default features and en
 To run an example from the cursive source code, you can run:
 
 ```
-cargo run -v --no-default-features --features pancurses --example select
+cargo run -v --no-default-features --features pancurses-backend --example select
 ```
 
 To select a specific backend in your application:
@@ -48,7 +48,7 @@ default-features = false
 [features]
 default = ["ncurses"]
 ncurses = ["cursive/ncurses"]
-pancurses = ["cursive/pancurses"]
-termion = ["cursive/termion"]
+pancurses = ["cursive/pancurses-backend"]
+termion = ["cursive/termion-backend"]
 bear-lib-terminal = ["cursive/bear-lib-terminal"]
 ```
