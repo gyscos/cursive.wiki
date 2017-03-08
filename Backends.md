@@ -2,10 +2,10 @@ To actually interface with the terminal, Cursive uses a backend library. While t
 
 ## Available backends
 
-* `ncurses` _(default)_: uses the [ncurses-rs] library directly. Currently only compatible on Linux and macOS.
-* `pancurses`: uses the [pancurses] library, which forwards calls to [ncurses-rs] on Linux/macOS or [pdcurses-sys] on Windows.
-* `termion`: uses the pure-rust [termion] library. Works on Linux, macOS, and Redox.
-* `bear-lib-terminal`: uses the cross-platform [BearLibTerminal.rs] binding. Works on Linux and Windows.
+* `ncurses-backend` _(default)_: uses the [ncurses-rs] library directly. Currently only compatible on Linux and macOS.
+* `pancurses-backend`: uses the [pancurses] library, which forwards calls to [ncurses-rs] on Linux/macOS or [pdcurses-sys] on Windows.
+* `termion-backend`: uses the pure-rust [termion] library. Works on Linux, macOS, and Redox.
+* `blt-backend`: uses the cross-platform [BearLibTerminal.rs] binding. Works on Linux and Windows.
 
     Note: BearLibTerminal is a graphical application emulating a terminal. There is an [archlinux package](https://aur.archlinux.org/packages/bearlibterminal-hg/), or you can [download a release](https://github.com/nabijaczleweli/BearLibTerminal.rs/releases).
 
@@ -33,7 +33,7 @@ To select a specific backend in your application:
 [dependencies.cursive]
 version = "0.3"
 default-features = false
-features = ["bear-lib-terminal"]
+features = ["blt-backend"]
 ```
 
 Or you can leave the choice to compilation time, forwarding cursive's features to your own application:
@@ -46,9 +46,9 @@ version = "0.3"
 default-features = false
 
 [features]
-default = ["ncurses"]
-ncurses = ["cursive/ncurses"]
-pancurses = ["cursive/pancurses-backend"]
-termion = ["cursive/termion-backend"]
-bear-lib-terminal = ["cursive/bear-lib-terminal"]
+default = ["ncurses-backend"]
+ncurses-backend = ["cursive/ncurses-backend"]
+pancurses-backend = ["cursive/pancurses-backend"]
+termion-backend = ["cursive/termion-backend"]
+blt-backend = ["cursive/blt-backend"]
 ```
