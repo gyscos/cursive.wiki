@@ -41,7 +41,7 @@ Or you can leave the choice to compilation time, forwarding cursive's features t
 ```toml
 # Cargo.toml
 
-[dependency.cursive]
+[dependencies.cursive]
 version = "0.5"
 default-features = false
 
