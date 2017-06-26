@@ -33,3 +33,6 @@ In this solution, the `View::on_event` method is updated to take an additional `
 * **Pro**: `Context` *could* be extended to include more information on the view chain.
 * **Con**: larger impact (changes the `View` trait)
 * **Con**: `Context` only useful for mouse events.
+
+
+I'll probably go with solution 2, since the size increase for the `Event` type is a rather remote concern.
