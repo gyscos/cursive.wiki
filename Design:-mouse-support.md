@@ -34,5 +34,8 @@ In this solution, the `View::on_event` method is updated to take an additional `
 * **Con**: larger impact (changes the `View` trait)
 * **Con**: `Context` only useful for mouse events.
 
+## Conclusion
 
 I'll probably go with solution 2, since the size increase for the `Event` type is a rather remote concern.
+
+A cleaner structure for mouse events would also be a nice thing.
