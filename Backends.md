@@ -52,3 +52,9 @@ pancurses-backend = ["cursive/pancurses-backend"]
 termion-backend = ["cursive/termion-backend"]
 blt-backend = ["cursive/blt-backend"]
 ```
+
+## Linking with BearLibTerminal.lib on Windows
+You need BearLibTerminal.lib file (to be downloaded on BearLibTerminal homepage) and copy it to
+```
+C:\Users\{Your Username}.multirust\toolchains\{current toolchain}\lib\rustlib\{current toolchain}\lib
+```
