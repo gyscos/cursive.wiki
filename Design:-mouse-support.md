@@ -34,8 +34,13 @@ In this solution, the `View::on_event` method is updated to take an additional `
 * **Con**: larger impact (changes the `View` trait)
 * **Con**: `Context` only useful for mouse events.
 
-## Conclusion
+## Decision
 
 I'll probably go with solution 2, since the size increase for the `Event` type is a rather remote concern.
 
-A cleaner structure for mouse events would also be a nice thing.
+A cleaner structure for mouse events would also be a nice thing. A cleaner structure for the entire event enum would be good actually, BUT! this will come in a separate project. First, focus on the mouse part only.
+
+## Event relativization
+
+With the selected solution comes the need for event relativization: when a view group forwards an event to its child, it must pass a modified version with the view offset added.
+This means view groups must know, at event-processing-time, where its children are located.
