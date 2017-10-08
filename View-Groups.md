@@ -1,5 +1,3 @@
-# View Groups
-
 The basic building block for UI layouts in Cursive is the `View`. 
 * Some views are simple leave nodes in the tree and directly handle their representation and behaviours.
 * Some views are wrapper around another view: this is a common solution to add new behaviour to a view. While technically view groups, they often forward most control in a straightforward way.
