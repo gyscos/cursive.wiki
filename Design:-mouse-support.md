@@ -44,3 +44,37 @@ A cleaner structure for mouse events would also be a nice thing. A cleaner struc
 
 With the selected solution comes the need for event relativization: when a view group forwards an event to its child, it must pass a modified version with the view offset added.
 This means view groups must know, at event-processing-time, where its children are located.
+
+## Behaviour changes
+
+### View Groups
+
+* **StackView**: relativize with the view offset.
+* **LinearLayout**, **ListView**:
+  * If button press:
+    * Find view for the given position. Change focus if needed. 
+  * If button release:
+    * Send to currently active view?
+  * If wheel move:
+    * Find view for the given position. Send the event without focus change?
+  * Relativize with the offset.
+  * Use ignored mouse wheel to scroll the view?
+
+### Leaf nodes
+
+* **Button**:
+  * Send click event if Left button is Pressed within bounds, then Released within bounds.
+* **EditText**, **TextArea**:
+  * Mouse wheel scroll on TextArea
+  * Left button press moves the cursor.
+* **Checkbox**, **radio**: left press+release toggles the state
+* **SelectView**: 
+  * Mouse wheel scrolls.
+  * Left press+release changes selection. Again sends on_enter?
+* **SliderView**:
+  * Mouse wheel moves the slider?
+  * Mouse press moves the slider? What about mouse hold?
+* **Menubar**:
+  * Left button opens a menu.
+  * Mouse wheel?
+  * Should left button make auto-hide menubar appear?
