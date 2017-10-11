@@ -60,6 +60,18 @@ This means view groups must know, at event-processing-time, where its children a
   * Relativize with the offset.
   * Use ignored mouse wheel to scroll the view?
 
+### Wrapper nodes
+
+* **BoxView**:
+  * Top-left is never changed, so just forward events.
+* **Dialog**:
+  * Top-left is always offset by `(1, 1)`, so constant relativization.
+* **Panel**:
+  * Constant `(1, 1)` offset.
+* **ShadowView**:
+  * Constant offset as well.
+* The other wrappers aren't even related to sizing.
+
 ### Leaf nodes
 
 * **Button**:
