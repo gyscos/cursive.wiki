@@ -1,4 +1,4 @@
-Cursive and [tui-rs](https://github.com/fdehau/tui-rs) are both making it easier to write Text User-Interfaces, and they may look like competitors, but they focus on different key aspects.
+Cursive and [tui-rs](https://github.com/fdehau/tui-rs) are both making TUIs easier to write, and while they may look like competitors, they focus on different key aspects.
 
 ## Shared features
 
