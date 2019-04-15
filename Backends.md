@@ -32,7 +32,7 @@ To select a specific backend in your application:
 # Cargo.toml
 
 [dependencies.cursive]
-version = "0.6"
+version = "0.11"
 default-features = false
 features = ["blt-backend"]
 ```
@@ -43,7 +43,7 @@ Or you can leave the choice to compilation time, forwarding cursive's features t
 # Cargo.toml
 
 [dependencies.cursive]
-version = "0.6"
+version = "0.11"
 default-features = false
 
 [features]
