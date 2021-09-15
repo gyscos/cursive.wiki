@@ -18,6 +18,17 @@ apt-get install libncursesw5-dev
 yum install ncurses-devel
 ```
 
+## openSUSE
+
+```
+zypper install ncurses5-devel
+```
+
+**NOTE**: On openSUSE Leap 15.3, linking may still fail even after installing the `ncurses5-devel` package. To fix this:
+
+1. Run `export NCURSES_RS_RUSTC_FLAGS="-L /usr/lib64/ncurses5"` in your shell.
+2. Run `cargo clean` and then `cargo build`.
+
 ## macOS
 
 ```
