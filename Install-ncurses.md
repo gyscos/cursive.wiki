@@ -34,3 +34,6 @@ zypper install ncurses5-devel
 ```
 brew install ncurses
 ```
+
+**NOTE**: In order to for pkg_config to find this version of ncurses, set
+`export PKG_CONFIG_PATH="/usr/local/opt/ncurses/lib/pkgconfig"`.
