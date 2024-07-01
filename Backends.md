@@ -2,8 +2,8 @@ To actually interface with the terminal, Cursive uses a backend library. While t
 
 ## Available backends
 
-* `crossterm-backend` _(default)_: uses the pure-rust [crossterm] library. Works crossplatform, even for windows systems down to version 7.
-* `ncurses-backend` : uses the [ncurses-rs] library directly. Currently only compatible on Linux and macOS. [Requires ncurses to be installed on the system.][install]
+* `crossterm-backend` _(default starting in cursive 0.21)_: uses the pure-rust [crossterm] library. Works crossplatform, even for windows systems down to version 7.
+* `ncurses-backend` _(was the default up to cursive 0.20 included)_: uses the [ncurses-rs] library directly. Currently only compatible on Linux and macOS. [Requires ncurses to be installed on the system.][install]
 * `pancurses-backend`: uses the [pancurses] library, which forwards calls to [ncurses-rs] on Linux/macOS or [pdcurses-sys] on Windows. [Requires ncurses to be installed on the system.][install]
 * `termion-backend`: uses the pure-rust [termion] library. Works on Linux, macOS, and Redox.
 * `blt-backend`: uses the cross-platform [BearLibTerminal.rs] binding. Works on Linux and Windows.
